@@ -1,6 +1,6 @@
 # Codecademy Piano Keys Project
 
-Click here for [Live Demo](https://farman-cloud.github.io/piano-keys/)
+Click here for [Live Demo](https://iamtanishka.github.io/Piano-App/)
 
 ## Table of contents
 * [Project Goals](#project-goals)
